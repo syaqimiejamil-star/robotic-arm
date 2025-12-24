@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Robotic Arm Development Project</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <style>
+    body {
+      font-family: Arial, Helvetica, sans-serif;
+      line-height: 1.6;
+      margin: 40px;
+      max-width: 900px;
+      color: #222;
+    }
+    h1, h2 {
+      color: #003366;
+    }
+    h1 {
+      border-bottom: 2px solid #003366;
+      padding-bottom: 10px;
+    }
+    section {
+      margin-bottom: 40px;
+    }
+    ul {
+      margin-left: 20px;
+    }
+    .highlight {
+      background: #f4f6f8;
+      padding: 15px;
+      border-left: 4px solid #003366;
+    }
+    a {
+      color: #003366;
+      text-decoration: none;
+      font-weight: bold;
+    }
+    a:hover {
+      text-decoration: underline;
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- 1. TITLE & PURPOSE -->
+  <section>
+    <h1>Robotic Arm Development Project</h1>
+    <p>
+      A multi-degree-of-freedom robotic arm designed to study kinematics,
+      actuator control, and embedded system integration.
+    </p>
+  </section>
+
+  <!-- 2. OVERVIEW -->
+  <section>
+    <h2>Project Overview</h2>
+    <p>
+      This project focuses on the design and implementation of a small robotic arm
+      for educational and experimental purposes. The primary objective is to gain
+      hands-on experience with robotic joint motion, control logic, and
+      coordination between hardware and software subsystems.
+    </p>
+  </section>
+
+  <!-- 3. SYSTEM ARCHITECTURE -->
+  <section>
+    <h2>System Architecture</h2>
+    <div class="highlight">
+      <ul>
+        <li><strong>Microcontroller:</strong> Arduino (motion control and sequencing)</li>
+        <li><strong>Actuators:</strong> Servo motors used as joint actuators</li>
+        <li><strong>Power Supply:</strong> External DC supply for stable torque output</li>
+        <li><strong>Sensors:</strong> None (open-loop control)</li>
+      </ul>
+    </div>
+    <p>
+      The microcontroller generates position commands for each joint actuator,
+      while power delivery is separated to prevent voltage drops during motion.
+    </p>
+  </section>
+
+  <!-- 4. MECHANICAL DESIGN -->
+  <section>
+    <h2>Mechanical Design</h2>
+    <ul>
+      <li><strong>Degrees of Freedom (DOF):</strong> 4</li>
+      <li><strong>Joint Type:</strong> Revolute joints</li>
+      <li><strong>Structure:</strong> Modular arm links</li>
+      <li><strong>Material:</strong> Plastic and light structural components</li>
+    </ul>
+    <p>
+      The robotic arm consists of a base, shoulder, elbow, and wrist joint.
+      Each joint allows rotational motion, enabling positioning within a limited
+      workspace suitable for basic manipulation tasks.
+    </p>
+  </section>
+
+  <!-- 5. CONTROL STRATEGY -->
+  <section>
+    <h2>Control Strategy</h2>
+    <p>
+      Motion control is implemented using open-loop position control of servo motors.
+      Joint movements are executed sequentially to reduce mechanical stress and
+      avoid sudden torque spikes. Timing delays are introduced to ensure smooth
+      and predictable motion.
+    </p>
+  </section>
+
+  <!-- 6. SOFTWARE & TOOLS -->
+  <section>
+    <h2>Software & Tools</h2>
+    <ul>
+      <li><strong>Programming Language:</strong> C / C++</li>
+      <li><strong>Development Environment:</strong> Arduino IDE</li>
+      <li><strong>Libraries:</strong> Servo motor control libraries</li>
+      <li><strong>Design Tools:</strong> Basic CAD and circuit design tools</li>
+    </ul>
+  </section>
+
+  <!-- 7. RESULTS -->
+  <section>
+    <h2>Results & Demonstration</h2>
+    <p>
+      The robotic arm successfully performs coordinated joint movements and is
+      capable of basic object positioning within its operational workspace.
+    </p>
+    <ul>
+      <li>Stable joint positioning</li>
+      <li>Repeatable motion sequences</li>
+      <li>Reliable microcontroller-actuator communication</li>
+    </ul>
+
+    <!-- Optional media -->
+    <!--
+    <img src="robotic_arm.jpg" alt="Robotic Arm Prototype" width="100%">
+    <p>
+      <a href="https://www.youtube.com/your-video-link">Video Demonstration</a>
+    </p>
+    -->
+  </section>
+
+  <!-- 8. CHALLENGES & IMPROVEMENTS -->
+  <section>
+    <h2>Challenges & Future Improvements</h2>
+    <p>
+      The main challenges encountered include limited torque output of the servo
+      motors and mechanical backlash at the joints. Future improvements will
+      focus on implementing closed-loop feedback, stronger actuators, and
+      inverse kinematics for more precise motion control.
+    </p>
+  </section>
+
+  <!-- 9. GITHUB -->
+  <section>
+    <h2>Source Code</h2>
+    <p>
+      <a href="https://github.com/yourusername/robotic-arm">
+        View Source Code on GitHub
+      </a>
+    </p>
+  </section>
+
+</body>
+</html>
